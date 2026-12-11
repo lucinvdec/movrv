@@ -1,0 +1,241 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+.mov001{
+  width: 100%;
+  margin: auto;
+  box-sizing: border-box;
+  font-family: Google Sans;
+  color:#fff;
+  font-size: 15px;
+  padding: 40px;
+}
+
+.mov002{
+  width: 100%;
+  max-width: 700px;
+  margin: auto;
+  box-sizing: border-box;
+  border-radius: 20px;
+  background: #000;
+  border: 1px solid #888;
+  position: relative;
+}
+
+.mov003{
+  max-width:700px;
+  width:100%;
+  aspect-ratio:16/9;
+  margin:auto;
+  box-sizing:border-box;
+  border-radius:20px 20px 0px 0px;
+  background:#000;
+  position:relative;
+  overflow:hidden;
+}
+
+.mov004{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  z-index:1;
+}
+
+.mov005{
+  position:absolute;
+  inset:0;
+  z-index:10;
+  background:linear-gradient(to bottom,transparent 40%,rgba(0,0,0,0.15) 55%,rgba(0,0,0,0.65) 80%,#000 100%);
+  pointer-events:none;
+}
+
+.mov006{
+  position: absolute;
+  width: fit-content;
+  background: #000;
+  border: 1px solid #fff;
+  border-radius: 20px;
+  padding: 0px 20px;
+  text-align: center;
+  top: 90px;
+  left: -31px;
+  z-index: 99;
+}
+
+.mov007{
+  position: absolute;
+  width: fit-content;
+  background: #000;
+  border: 1px solid #fff;
+  border-radius: 20px;
+  padding: 0pc 20px;
+  text-align: center;
+  top: 230px;
+  right: -40px;
+  z-index: 99;
+}
+
+.mov008{
+  position: absolute;
+  width: fit-content;
+  background: #000;
+  border: 1px solid #fff;
+  border-radius: 20px;
+  padding: 0px 20px;
+  text-align: center;
+  top: 300px;
+  left: -31px;
+  z-index: 99;
+}
+
+.mov009{
+  position: absolute;
+  aspect-ratio: 1/1;
+  background: #000;
+  border: 1px solid #fff;
+  border-radius: 1000px;
+  padding: 1px 16px;
+  text-align: center;
+  bottom: 320px;
+  right: -26px;
+  font-size: 27px;
+  z-index: 99;
+}
+
+.mov010{
+  display: flex;
+  width: 90%;
+  margin: auto;
+  position: relative;
+  z-index: 99;
+}
+
+.mov011{
+  width: 50px;
+  aspect-ratio: 1 / 1;
+  border-radius: 50px;
+  box-sizing: border-box;
+  border: 1px solid #7d7d7d;
+}
+
+.mov012{
+  margin-top: 10px;
+  margin-left: 14px;
+}
+
+.mov013{
+  font-size: 14px;
+  color: #9f9f9f;
+  text-shadow: 0px 1px 5px #000000;
+  line-height: 1;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.mov014{
+  font-size: 12px;
+  font-style: oblique;
+  color: #888;
+}
+
+.mov015{
+  font-size: 12px;
+  color: #888;
+  margin-top: 5px;
+  position: absolute;
+  right: 0;
+}
+
+.mov016{
+  padding: 15px 35px;
+  line-height: 1.2;
+}
+
+.mov017{
+  font-size: 30px;
+  font-weight: 600;
+  text-transform: uppercase;
+  display: inline-block;
+}
+
+.mov018{
+  font-size: 25px;
+  margin-left: 7px;
+  text-transform: uppercase;
+  display: inline-block;
+}
+
+.mov019{
+  font-size: 22px;
+}
+
+.mov020{
+  font-size: 16px;
+  color: #666;
+  margin: 7px 0px;
+}
+
+.mov021{
+  font-size: 13px;
+  color: #c5c5c5;
+  border-left: 2px solid #78b9ff;
+  padding-left: 9px;
+  margin: 20px auto;
+}
+
+.mov022{
+  font-size: 20px;
+  color: #efefef;
+  margin: 20px 10px 0px 10px;
+  text-align: justify;
+  line-height: 1.6;
+}
+
+.mov023{
+  font-size: 15px;
+  color: #efefef;
+  margin: 0px 20px;
+  text-align: justify;
+  line-height: 1.6;
+}
+
+.mov024{
+  font-size: 22px;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-top: 40px;
+}
+
+.mov025{
+  display:flex;
+  justify-content: space-around;
+}
+
+.mov026{
+  width: 230px;
+  height: 120px;
+  border: 1px solid #464646;
+  filter: brightness(0.8) grayscale(1);
+}
+
+.mov027{
+  width: 250px;
+  height:140px;
+  border: 1px solid #ababab;
+  box-shadow: 0px 0px 10px #fff;
+  margin-top:-10px;
+}
+
+.mov028{
+  width: 230px;
+  height: 120px;
+  border: 1px solid #464646;
+  filter: brightness(0.8) grayscale(1);
+}
+
+.mov029{
+  font-size: 12px;
+  color: #888;
+  text-align: center;
+  margin: 40px auto 20px auto;
+}
